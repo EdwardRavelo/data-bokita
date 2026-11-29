@@ -1,7 +1,7 @@
 {
   "version": 1,
   "year": 2026,
-  "generatedAt": "2026-11-27T18:42:32.221Z",
+  "generatedAt": "2026-11-29T17:27:02.133Z",
   "source": "ESPN",
   "matches": [
     {
@@ -7130,7 +7130,7 @@
           "period": 2,
           "teamId": "11989",
           "player": "Lucas Varaldo",
-          "secondary": "Matías Vera"
+          "secondary": "Matias Vera"
         },
         {
           "type": "yellowCard",
@@ -7278,7 +7278,7 @@
             },
             {
               "id": "218440",
-              "name": "Matías Vera",
+              "name": "Matias Vera",
               "jersey": "22",
               "position": "CM-R",
               "subbedIn": false,
@@ -14565,7 +14565,7 @@
           "minute": "84'",
           "period": 2,
           "teamId": "7764",
-          "player": "Pablo Ferreira",
+          "player": "Pablo Thomaz",
           "secondary": "Ivan Gomez"
         },
         {
@@ -14868,7 +14868,7 @@
             },
             {
               "id": "274441",
-              "name": "Pablo Ferreira",
+              "name": "Pablo Thomaz",
               "jersey": "26",
               "position": "SUB",
               "subbedIn": true,
@@ -17438,7 +17438,7 @@
             },
             {
               "id": "218440",
-              "name": "Matías Vera",
+              "name": "Matias Vera",
               "jersey": "22",
               "position": "CM-R",
               "subbedIn": false,
