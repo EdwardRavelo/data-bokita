@@ -1,7 +1,7 @@
 {
   "version": 1,
   "year": 2026,
-  "generatedAt": "2026-11-30T21:59:31.943Z",
+  "generatedAt": "2026-12-03T11:00:02.444Z",
   "source": "ESPN",
   "matches": [
     {
@@ -2087,6 +2087,42 @@
           "shortName": "Gimnasia LP",
           "abbreviation": "GLP",
           "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/9.png"
+        },
+        "score": 0,
+        "shootout": null
+      }
+    },
+    {
+      "id": "401932277",
+      "date": "2026-12-02T23:00Z",
+      "timeConfirmed": true,
+      "status": "finished",
+      "clock": null,
+      "decidedBy": "regular",
+      "competition": {
+        "slug": "arg.copa",
+        "name": "Copa Argentina",
+        "stage": "Final"
+      },
+      "venue": "'Estadio Único Madre de Ciudades",
+      "home": {
+        "team": {
+          "id": "5",
+          "name": "Boca Juniors",
+          "shortName": "Boca",
+          "abbreviation": "CABJ",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/5.png"
+        },
+        "score": 3,
+        "shootout": null
+      },
+      "away": {
+        "team": {
+          "id": "7764",
+          "name": "Platense",
+          "shortName": "Platense",
+          "abbreviation": "PLA",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/7764.png"
         },
         "score": 0,
         "shootout": null
@@ -36964,6 +37000,679 @@
               "id": "303633",
               "name": "Marco Pellegrino",
               "jersey": "26",
+              "position": "SUB",
+              "subbedIn": false,
+              "subbedOut": false
+            }
+          ]
+        }
+      ],
+      "eventsMatchScore": true
+    },
+    "401932277": {
+      "events": [
+        {
+          "type": "yellowCard",
+          "minute": "14'",
+          "period": 1,
+          "teamId": "5",
+          "player": "Milton Delgado",
+          "secondary": null
+        },
+        {
+          "type": "goal",
+          "minute": "19'",
+          "period": 1,
+          "teamId": "5",
+          "player": "Sebastián Villa",
+          "secondary": null
+        },
+        {
+          "type": "yellowCard",
+          "minute": "49'",
+          "period": 2,
+          "teamId": "7764",
+          "player": "Maximiliano Amarfil",
+          "secondary": null
+        },
+        {
+          "type": "substitution",
+          "minute": "59'",
+          "period": 2,
+          "teamId": "7764",
+          "player": "Franco Zapiola",
+          "secondary": "Maximiliano Amarfil"
+        },
+        {
+          "type": "substitution",
+          "minute": "59'",
+          "period": 2,
+          "teamId": "7764",
+          "player": "Juan Gauto",
+          "secondary": "Guido Mainero"
+        },
+        {
+          "type": "substitution",
+          "minute": "67'",
+          "period": 2,
+          "teamId": "5",
+          "player": "Alan Velasco",
+          "secondary": "Tomás Aranda"
+        },
+        {
+          "type": "substitution",
+          "minute": "67'",
+          "period": 2,
+          "teamId": "5",
+          "player": "Adam Bareiro",
+          "secondary": "Miguel Merentiel"
+        },
+        {
+          "type": "substitution",
+          "minute": "67'",
+          "period": 2,
+          "teamId": "5",
+          "player": "Tomás Belmonte",
+          "secondary": "Milton Delgado"
+        },
+        {
+          "type": "yellowCard",
+          "minute": "70'",
+          "period": 2,
+          "teamId": "7764",
+          "player": "Pablo Thomaz",
+          "secondary": null
+        },
+        {
+          "type": "substitution",
+          "minute": "70'",
+          "period": 2,
+          "teamId": "7764",
+          "player": "Augusto Lotti",
+          "secondary": "Gonzalo Lencina"
+        },
+        {
+          "type": "substitution",
+          "minute": "79'",
+          "period": 2,
+          "teamId": "7764",
+          "player": "Juan Ignacio Saborido",
+          "secondary": "Agustín Lagos"
+        },
+        {
+          "type": "substitution",
+          "minute": "80'",
+          "period": 2,
+          "teamId": "7764",
+          "player": "Gastón Togni",
+          "secondary": "Nicolas Retamar"
+        },
+        {
+          "type": "yellowCard",
+          "minute": "80'",
+          "period": 2,
+          "teamId": "5",
+          "player": "Adam Bareiro",
+          "secondary": null
+        },
+        {
+          "type": "goal",
+          "minute": "81'",
+          "period": 2,
+          "teamId": "5",
+          "player": "Alan Velasco",
+          "secondary": null
+        },
+        {
+          "type": "substitution",
+          "minute": "83'",
+          "period": 2,
+          "teamId": "5",
+          "player": "Leonel Flores",
+          "secondary": "Sebastián Villa"
+        },
+        {
+          "type": "substitution",
+          "minute": "87'",
+          "period": 2,
+          "teamId": "5",
+          "player": "Rodrigo Battaglia",
+          "secondary": "Santiago Ascacibar"
+        },
+        {
+          "type": "yellowCard",
+          "minute": "90'+1'",
+          "period": 2,
+          "teamId": "7764",
+          "player": "Martín Barrios",
+          "secondary": null
+        },
+        {
+          "type": "yellowCard",
+          "minute": "90'+2'",
+          "period": 2,
+          "teamId": "7764",
+          "player": "Pablo Thomaz",
+          "secondary": null
+        },
+        {
+          "type": "redCard",
+          "minute": "90'+2'",
+          "period": 2,
+          "teamId": "7764",
+          "player": "Pablo Thomaz",
+          "secondary": null
+        },
+        {
+          "type": "yellowCard",
+          "minute": "90'+3'",
+          "period": 2,
+          "teamId": "7764",
+          "player": "Ignacio Vázquez",
+          "secondary": null
+        },
+        {
+          "type": "yellowCard",
+          "minute": "90'+4'",
+          "period": 2,
+          "teamId": "5",
+          "player": "Leandro Paredes",
+          "secondary": null
+        },
+        {
+          "type": "yellowCard",
+          "minute": "90'+4'",
+          "period": 2,
+          "teamId": "7764",
+          "player": "Franco Zapiola",
+          "secondary": null
+        },
+        {
+          "type": "goal",
+          "minute": "90'+4'",
+          "period": 2,
+          "teamId": "5",
+          "player": "Adam Bareiro",
+          "secondary": null
+        }
+      ],
+      "stats": [
+        {
+          "key": "possessionPct",
+          "label": "Posesión",
+          "home": "61.4%",
+          "away": "38.6%",
+          "homeValue": 61.4,
+          "awayValue": 38.6
+        },
+        {
+          "key": "totalShots",
+          "label": "Remates",
+          "home": "5",
+          "away": "17",
+          "homeValue": 5,
+          "awayValue": 17
+        },
+        {
+          "key": "shotsOnTarget",
+          "label": "Remates al arco",
+          "home": "3",
+          "away": "2",
+          "homeValue": 3,
+          "awayValue": 2
+        },
+        {
+          "key": "saves",
+          "label": "Atajadas",
+          "home": "2",
+          "away": "0",
+          "homeValue": 2,
+          "awayValue": 0
+        },
+        {
+          "key": "wonCorners",
+          "label": "Córners",
+          "home": "6",
+          "away": "4",
+          "homeValue": 6,
+          "awayValue": 4
+        },
+        {
+          "key": "offsides",
+          "label": "Offsides",
+          "home": "1",
+          "away": "0",
+          "homeValue": 1,
+          "awayValue": 0
+        },
+        {
+          "key": "foulsCommitted",
+          "label": "Faltas",
+          "home": "9",
+          "away": "13",
+          "homeValue": 9,
+          "awayValue": 13
+        },
+        {
+          "key": "yellowCards",
+          "label": "Amarillas",
+          "home": "3",
+          "away": "5",
+          "homeValue": 3,
+          "awayValue": 5
+        },
+        {
+          "key": "redCards",
+          "label": "Rojas",
+          "home": "0",
+          "away": "1",
+          "homeValue": 0,
+          "awayValue": 1
+        },
+        {
+          "key": "totalPasses",
+          "label": "Pases",
+          "home": "468",
+          "away": "290",
+          "homeValue": 468,
+          "awayValue": 290
+        },
+        {
+          "key": "accuratePasses",
+          "label": "Pases precisos",
+          "home": "391",
+          "away": "209",
+          "homeValue": 391,
+          "awayValue": 209
+        },
+        {
+          "key": "totalTackles",
+          "label": "Quites",
+          "home": "12",
+          "away": "15",
+          "homeValue": 12,
+          "awayValue": 15
+        }
+      ],
+      "lineups": [
+        {
+          "teamId": "5",
+          "formation": "4-3-3",
+          "starters": [
+            {
+              "id": "166323",
+              "name": "Álvaro Montero",
+              "jersey": "1",
+              "position": "G",
+              "subbedIn": false,
+              "subbedOut": false
+            },
+            {
+              "id": "338991",
+              "name": "Leandro Lozano",
+              "jersey": "17",
+              "position": "RB",
+              "subbedIn": false,
+              "subbedOut": false
+            },
+            {
+              "id": "290542",
+              "name": "Lautaro Blanco",
+              "jersey": "3",
+              "position": "LB",
+              "subbedIn": false,
+              "subbedOut": false
+            },
+            {
+              "id": "153115",
+              "name": "Leandro Paredes",
+              "jersey": "5",
+              "position": "CM",
+              "subbedIn": false,
+              "subbedOut": false
+            },
+            {
+              "id": "341457",
+              "name": "Lautaro Di Lollo",
+              "jersey": "2",
+              "position": "CD-R",
+              "subbedIn": false,
+              "subbedOut": false
+            },
+            {
+              "id": "400357",
+              "name": "Facundo Herrera",
+              "jersey": "42",
+              "position": "CD-L",
+              "subbedIn": false,
+              "subbedOut": false
+            },
+            {
+              "id": "233734",
+              "name": "Santiago Ascacibar",
+              "jersey": "25",
+              "position": "RM",
+              "subbedIn": false,
+              "subbedOut": true
+            },
+            {
+              "id": "382978",
+              "name": "Milton Delgado",
+              "jersey": "18",
+              "position": "LM",
+              "subbedIn": false,
+              "subbedOut": true
+            },
+            {
+              "id": "260812",
+              "name": "Miguel Merentiel",
+              "jersey": "16",
+              "position": "F",
+              "subbedIn": false,
+              "subbedOut": true
+            },
+            {
+              "id": "141790",
+              "name": "Sebastián Villa",
+              "jersey": "22",
+              "position": "RF",
+              "subbedIn": false,
+              "subbedOut": true
+            },
+            {
+              "id": "400359",
+              "name": "Tomás Aranda",
+              "jersey": "10",
+              "position": "LF",
+              "subbedIn": false,
+              "subbedOut": true
+            }
+          ],
+          "bench": [
+            {
+              "id": "202025",
+              "name": "Carlos Palacios",
+              "jersey": "7",
+              "position": "SUB",
+              "subbedIn": false,
+              "subbedOut": false
+            },
+            {
+              "id": "152706",
+              "name": "Rodrigo Battaglia",
+              "jersey": "6",
+              "position": "SUB",
+              "subbedIn": true,
+              "subbedOut": false
+            },
+            {
+              "id": "371485",
+              "name": "Dylan Gorosito",
+              "jersey": "24",
+              "position": "SUB",
+              "subbedIn": false,
+              "subbedOut": false
+            },
+            {
+              "id": "335580",
+              "name": "Leandro Brey",
+              "jersey": "12",
+              "position": "SUB",
+              "subbedIn": false,
+              "subbedOut": false
+            },
+            {
+              "id": "256199",
+              "name": "Tomás Belmonte",
+              "jersey": "8",
+              "position": "SUB",
+              "subbedIn": true,
+              "subbedOut": false
+            },
+            {
+              "id": "252629",
+              "name": "Adam Bareiro",
+              "jersey": "28",
+              "position": "SUB",
+              "subbedIn": true,
+              "subbedOut": false
+            },
+            {
+              "id": "286516",
+              "name": "Alan Velasco",
+              "jersey": "20",
+              "position": "SUB",
+              "subbedIn": true,
+              "subbedOut": false
+            },
+            {
+              "id": "189952",
+              "name": "Jorge Figal",
+              "jersey": "4",
+              "position": "SUB",
+              "subbedIn": false,
+              "subbedOut": false
+            },
+            {
+              "id": "400360",
+              "name": "Leonel Flores",
+              "jersey": "19",
+              "position": "SUB",
+              "subbedIn": true,
+              "subbedOut": false
+            },
+            {
+              "id": "286902",
+              "name": "Ayrton Costa",
+              "jersey": "32",
+              "position": "SUB",
+              "subbedIn": false,
+              "subbedOut": false
+            },
+            {
+              "id": "171771",
+              "name": "Enner Valencia",
+              "jersey": "13",
+              "position": "SUB",
+              "subbedIn": false,
+              "subbedOut": false
+            },
+            {
+              "id": "259166",
+              "name": "Malcom Braida",
+              "jersey": "27",
+              "position": "SUB",
+              "subbedIn": false,
+              "subbedOut": false
+            }
+          ]
+        },
+        {
+          "teamId": "7764",
+          "formation": "4-2-3-1",
+          "starters": [
+            {
+              "id": "271254",
+              "name": "Juan Pablo Cozzani",
+              "jersey": "30",
+              "position": "G",
+              "subbedIn": false,
+              "subbedOut": false
+            },
+            {
+              "id": "292394",
+              "name": "Agustín Lagos",
+              "jersey": "4",
+              "position": "RB",
+              "subbedIn": false,
+              "subbedOut": true
+            },
+            {
+              "id": "335100",
+              "name": "Tomas Silva",
+              "jersey": "3",
+              "position": "LB",
+              "subbedIn": false,
+              "subbedOut": false
+            },
+            {
+              "id": "274441",
+              "name": "Pablo Thomaz",
+              "jersey": "26",
+              "position": "LM",
+              "subbedIn": false,
+              "subbedOut": false
+            },
+            {
+              "id": "3518",
+              "name": "Ignacio Vázquez",
+              "jersey": "13",
+              "position": "CD-R",
+              "subbedIn": false,
+              "subbedOut": false
+            },
+            {
+              "id": "200303",
+              "name": "Víctor Cuesta",
+              "jersey": "31",
+              "position": "CD-L",
+              "subbedIn": false,
+              "subbedOut": false
+            },
+            {
+              "id": "213170",
+              "name": "Guido Mainero",
+              "jersey": "7",
+              "position": "AM-R",
+              "subbedIn": false,
+              "subbedOut": true
+            },
+            {
+              "id": "287496",
+              "name": "Martín Barrios",
+              "jersey": "24",
+              "position": "RM",
+              "subbedIn": false,
+              "subbedOut": false
+            },
+            {
+              "id": "285380",
+              "name": "Gonzalo Lencina",
+              "jersey": "99",
+              "position": "F",
+              "subbedIn": false,
+              "subbedOut": true
+            },
+            {
+              "id": "379729",
+              "name": "Maximiliano Amarfil",
+              "jersey": "15",
+              "position": "AM",
+              "subbedIn": false,
+              "subbedOut": true
+            },
+            {
+              "id": "310736",
+              "name": "Nicolas Retamar",
+              "jersey": "43",
+              "position": "AM-L",
+              "subbedIn": false,
+              "subbedOut": true
+            }
+          ],
+          "bench": [
+            {
+              "id": "358106",
+              "name": "Eugenio Raggio",
+              "jersey": "6",
+              "position": "SUB",
+              "subbedIn": false,
+              "subbedOut": false
+            },
+            {
+              "id": "233948",
+              "name": "Bautista Merlini",
+              "jersey": "18",
+              "position": "SUB",
+              "subbedIn": false,
+              "subbedOut": false
+            },
+            {
+              "id": "166297",
+              "name": "Ivan Gomez",
+              "jersey": "5",
+              "position": "SUB",
+              "subbedIn": false,
+              "subbedOut": false
+            },
+            {
+              "id": "206681",
+              "name": "Augusto Lotti",
+              "jersey": "21",
+              "position": "SUB",
+              "subbedIn": true,
+              "subbedOut": false
+            },
+            {
+              "id": "123859",
+              "name": "Nico López",
+              "jersey": "11",
+              "position": "SUB",
+              "subbedIn": false,
+              "subbedOut": false
+            },
+            {
+              "id": "319195",
+              "name": "Juan Ignacio Saborido",
+              "jersey": "25",
+              "position": "SUB",
+              "subbedIn": true,
+              "subbedOut": false
+            },
+            {
+              "id": "252202",
+              "name": "Gastón Togni",
+              "jersey": "16",
+              "position": "SUB",
+              "subbedIn": true,
+              "subbedOut": false
+            },
+            {
+              "id": "382974",
+              "name": "Mateo Mendia",
+              "jersey": "34",
+              "position": "SUB",
+              "subbedIn": false,
+              "subbedOut": false
+            },
+            {
+              "id": "322911",
+              "name": "Franco Zapiola",
+              "jersey": "10",
+              "position": "SUB",
+              "subbedIn": true,
+              "subbedOut": false
+            },
+            {
+              "id": "285245",
+              "name": "Juan Gauto",
+              "jersey": "33",
+              "position": "SUB",
+              "subbedIn": true,
+              "subbedOut": false
+            },
+            {
+              "id": "258437",
+              "name": "Brian Bustos",
+              "jersey": "1",
+              "position": "SUB",
+              "subbedIn": false,
+              "subbedOut": false
+            },
+            {
+              "id": "287687",
+              "name": "Bruno Sepúlveda",
+              "jersey": "79",
               "position": "SUB",
               "subbedIn": false,
               "subbedOut": false
