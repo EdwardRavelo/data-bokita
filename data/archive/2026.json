@@ -1,7 +1,7 @@
 {
   "version": 1,
   "year": 2026,
-  "generatedAt": "2026-12-05T17:46:14.466Z",
+  "generatedAt": "2026-12-06T17:40:35.069Z",
   "source": "ESPN",
   "matches": [
     {
@@ -18428,7 +18428,7 @@
           "period": 2,
           "teamId": "20",
           "player": "Eric Ramírez",
-          "secondary": "Julián Palacios"
+          "secondary": "Julián Palacio"
         },
         {
           "type": "substitution",
@@ -18824,7 +18824,7 @@
             },
             {
               "id": "298859",
-              "name": "Julián Palacios",
+              "name": "Julián Palacio",
               "jersey": "20",
               "position": "RM",
               "subbedIn": false,
