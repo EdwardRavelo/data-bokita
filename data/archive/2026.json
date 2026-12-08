@@ -1,7 +1,7 @@
 {
   "version": 1,
   "year": 2026,
-  "generatedAt": "2026-12-07T22:30:53.115Z",
+  "generatedAt": "2026-12-08T21:10:15.774Z",
   "source": "ESPN",
   "matches": [
     {
@@ -14673,7 +14673,7 @@
           "minute": "84'",
           "period": 2,
           "teamId": "7764",
-          "player": "Pablo Ferreira",
+          "player": "Pablo Thomaz",
           "secondary": "Ivan Gomez"
         },
         {
@@ -14976,7 +14976,7 @@
             },
             {
               "id": "274441",
-              "name": "Pablo Ferreira",
+              "name": "Pablo Thomaz",
               "jersey": "26",
               "position": "SUB",
               "subbedIn": true,
@@ -37116,7 +37116,7 @@
           "minute": "70'",
           "period": 2,
           "teamId": "7764",
-          "player": "Pablo Ferreira",
+          "player": "Pablo Thomaz",
           "secondary": null
         },
         {
@@ -37188,7 +37188,7 @@
           "minute": "90'+2'",
           "period": 2,
           "teamId": "7764",
-          "player": "Pablo Ferreira",
+          "player": "Pablo Thomaz",
           "secondary": null
         },
         {
@@ -37196,7 +37196,7 @@
           "minute": "90'+2'",
           "period": 2,
           "teamId": "7764",
-          "player": "Pablo Ferreira",
+          "player": "Pablo Thomaz",
           "secondary": null
         },
         {
@@ -37553,7 +37553,7 @@
             },
             {
               "id": "274441",
-              "name": "Pablo Ferreira",
+              "name": "Pablo Thomaz",
               "jersey": "26",
               "position": "LM",
               "subbedIn": false,
