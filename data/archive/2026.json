@@ -1,7 +1,7 @@
 {
   "version": 1,
   "year": 2026,
-  "generatedAt": "2026-12-08T21:10:15.774Z",
+  "generatedAt": "2026-12-09T23:54:39.253Z",
   "source": "ESPN",
   "matches": [
     {
@@ -7238,7 +7238,7 @@
           "period": 2,
           "teamId": "11989",
           "player": "Lucas Varaldo",
-          "secondary": "Matías Vera"
+          "secondary": "Matias Vera"
         },
         {
           "type": "yellowCard",
@@ -7386,7 +7386,7 @@
             },
             {
               "id": "218440",
-              "name": "Matías Vera",
+              "name": "Matias Vera",
               "jersey": "22",
               "position": "CM-R",
               "subbedIn": false,
@@ -17546,7 +17546,7 @@
             },
             {
               "id": "218440",
-              "name": "Matías Vera",
+              "name": "Matias Vera",
               "jersey": "22",
               "position": "CM-R",
               "subbedIn": false,
