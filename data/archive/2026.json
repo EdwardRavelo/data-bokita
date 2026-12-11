@@ -1,7 +1,7 @@
 {
   "version": 1,
   "year": 2026,
-  "generatedAt": "2026-12-09T23:54:39.253Z",
+  "generatedAt": "2026-12-11T02:21:16.677Z",
   "source": "ESPN",
   "matches": [
     {
@@ -39080,7 +39080,7 @@
           "period": 2,
           "teamId": "17",
           "player": "Sebastian Zaracho",
-          "secondary": "Juan Giménez"
+          "secondary": "Juan Gimenez"
         },
         {
           "type": "substitution",
@@ -39252,7 +39252,7 @@
             },
             {
               "id": "338923",
-              "name": "Juan Giménez",
+              "name": "Juan Gimenez",
               "jersey": "24",
               "position": "CD-R",
               "subbedIn": false,
