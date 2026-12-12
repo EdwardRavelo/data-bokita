@@ -1,7 +1,7 @@
 {
   "version": 1,
   "year": 2026,
-  "generatedAt": "2026-12-11T02:21:16.677Z",
+  "generatedAt": "2026-12-12T02:10:45.399Z",
   "source": "ESPN",
   "matches": [
     {
@@ -8383,7 +8383,7 @@
           "minute": "41'",
           "period": 1,
           "teamId": "20",
-          "player": "Julián Palacios",
+          "player": "Julián Palacio",
           "secondary": "Rafael Profini"
         },
         {
@@ -8407,7 +8407,7 @@
           "minute": "58'",
           "period": 2,
           "teamId": "20",
-          "player": "Julián Palacios",
+          "player": "Julián Palacio",
           "secondary": null
         },
         {
@@ -8448,7 +8448,7 @@
           "period": 2,
           "teamId": "20",
           "player": "Santiago Grella",
-          "secondary": "Julián Palacios"
+          "secondary": "Julián Palacio"
         },
         {
           "type": "substitution",
@@ -8620,7 +8620,7 @@
             },
             {
               "id": "298859",
-              "name": "Julián Palacios",
+              "name": "Julián Palacio",
               "jersey": "20",
               "position": "RM",
               "subbedIn": false,
@@ -18464,7 +18464,7 @@
           "period": 2,
           "teamId": "20",
           "player": "Eric Ramírez",
-          "secondary": "Julián Palacios"
+          "secondary": "Julián Palacio"
         },
         {
           "type": "substitution",
@@ -18860,7 +18860,7 @@
             },
             {
               "id": "298859",
-              "name": "Julián Palacios",
+              "name": "Julián Palacio",
               "jersey": "20",
               "position": "RM",
               "subbedIn": false,
@@ -36137,7 +36137,7 @@
           "bench": [
             {
               "id": "361299",
-              "name": "Tomas Perez",
+              "name": "Tomás Pérez",
               "jersey": "25",
               "position": "SUB",
               "subbedIn": false,
