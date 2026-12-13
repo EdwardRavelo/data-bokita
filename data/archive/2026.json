@@ -1,7 +1,7 @@
 {
   "version": 1,
   "year": 2026,
-  "generatedAt": "2026-12-12T02:10:45.399Z",
+  "generatedAt": "2026-12-13T00:55:28.520Z",
   "source": "ESPN",
   "matches": [
     {
@@ -11508,7 +11508,7 @@
           "minute": "72'",
           "period": 2,
           "teamId": "8950",
-          "player": "Luciano Gonzalez",
+          "player": "Luciano González",
           "secondary": "Ayrton Portillo"
         },
         {
@@ -11835,7 +11835,7 @@
             },
             {
               "id": "382777",
-              "name": "Luciano Gonzalez",
+              "name": "Luciano González",
               "jersey": "9",
               "position": "SUB",
               "subbedIn": true,
