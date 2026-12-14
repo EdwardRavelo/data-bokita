@@ -1,7 +1,7 @@
 {
   "version": 1,
   "year": 2026,
-  "generatedAt": "2026-12-13T00:55:28.520Z",
+  "generatedAt": "2026-12-14T00:32:43.898Z",
   "source": "ESPN",
   "matches": [
     {
@@ -8383,7 +8383,7 @@
           "minute": "41'",
           "period": 1,
           "teamId": "20",
-          "player": "Julián Palacio",
+          "player": "Julián Palacios",
           "secondary": "Rafael Profini"
         },
         {
@@ -8407,7 +8407,7 @@
           "minute": "58'",
           "period": 2,
           "teamId": "20",
-          "player": "Julián Palacio",
+          "player": "Julián Palacios",
           "secondary": null
         },
         {
@@ -8448,7 +8448,7 @@
           "period": 2,
           "teamId": "20",
           "player": "Santiago Grella",
-          "secondary": "Julián Palacio"
+          "secondary": "Julián Palacios"
         },
         {
           "type": "substitution",
@@ -8620,7 +8620,7 @@
             },
             {
               "id": "298859",
-              "name": "Julián Palacio",
+              "name": "Julián Palacios",
               "jersey": "20",
               "position": "RM",
               "subbedIn": false,
@@ -18464,7 +18464,7 @@
           "period": 2,
           "teamId": "20",
           "player": "Eric Ramírez",
-          "secondary": "Julián Palacio"
+          "secondary": "Julián Palacios"
         },
         {
           "type": "substitution",
@@ -18860,7 +18860,7 @@
             },
             {
               "id": "298859",
-              "name": "Julián Palacio",
+              "name": "Julián Palacios",
               "jersey": "20",
               "position": "RM",
               "subbedIn": false,
