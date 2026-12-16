@@ -1,7 +1,7 @@
 {
   "version": 1,
   "year": 2026,
-  "generatedAt": "2026-12-16T04:08:02.249Z",
+  "generatedAt": "2026-12-16T19:18:06.699Z",
   "source": "ESPN",
   "matches": [
     {
@@ -7238,7 +7238,7 @@
           "period": 2,
           "teamId": "11989",
           "player": "Lucas Varaldo",
-          "secondary": "Matías Vera"
+          "secondary": "Matias Vera"
         },
         {
           "type": "yellowCard",
@@ -7386,7 +7386,7 @@
             },
             {
               "id": "218440",
-              "name": "Matías Vera",
+              "name": "Matias Vera",
               "jersey": "22",
               "position": "CM-R",
               "subbedIn": false,
@@ -11508,7 +11508,7 @@
           "minute": "72'",
           "period": 2,
           "teamId": "8950",
-          "player": "Luciano González",
+          "player": "Luciano Gonzalez",
           "secondary": "Ayrton Portillo"
         },
         {
@@ -11835,7 +11835,7 @@
             },
             {
               "id": "382777",
-              "name": "Luciano González",
+              "name": "Luciano Gonzalez",
               "jersey": "9",
               "position": "SUB",
               "subbedIn": true,
