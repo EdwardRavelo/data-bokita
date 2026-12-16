@@ -1,7 +1,7 @@
 {
   "version": 1,
   "year": 2026,
-  "generatedAt": "2026-12-14T00:32:43.898Z",
+  "generatedAt": "2026-12-16T04:08:02.249Z",
   "source": "ESPN",
   "matches": [
     {
@@ -7238,7 +7238,7 @@
           "period": 2,
           "teamId": "11989",
           "player": "Lucas Varaldo",
-          "secondary": "Matias Vera"
+          "secondary": "Matías Vera"
         },
         {
           "type": "yellowCard",
@@ -7386,7 +7386,7 @@
             },
             {
               "id": "218440",
-              "name": "Matias Vera",
+              "name": "Matías Vera",
               "jersey": "22",
               "position": "CM-R",
               "subbedIn": false,
@@ -39080,7 +39080,7 @@
           "period": 2,
           "teamId": "17",
           "player": "Sebastian Zaracho",
-          "secondary": "Juan Gimenez"
+          "secondary": "Juan Giménez"
         },
         {
           "type": "substitution",
@@ -39252,7 +39252,7 @@
             },
             {
               "id": "338923",
-              "name": "Juan Gimenez",
+              "name": "Juan Giménez",
               "jersey": "24",
               "position": "CD-R",
               "subbedIn": false,
