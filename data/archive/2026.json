@@ -1,7 +1,7 @@
 {
   "version": 1,
   "year": 2026,
-  "generatedAt": "2026-12-16T19:18:06.699Z",
+  "generatedAt": "2026-12-18T15:37:22.082Z",
   "source": "ESPN",
   "matches": [
     {
@@ -10250,7 +10250,7 @@
           "minute": "83'",
           "period": 2,
           "teamId": "11",
-          "player": "Facundo Valdéz",
+          "player": "Facundo Valdez",
           "secondary": "Maximiliano Gutiérrez"
         },
         {
@@ -10681,7 +10681,7 @@
           "bench": [
             {
               "id": "401383",
-              "name": "Facundo Valdéz",
+              "name": "Facundo Valdez",
               "jersey": "43",
               "position": "SUB",
               "subbedIn": true,
@@ -11508,7 +11508,7 @@
           "minute": "72'",
           "period": 2,
           "teamId": "8950",
-          "player": "Luciano Gonzalez",
+          "player": "Luciano González",
           "secondary": "Ayrton Portillo"
         },
         {
@@ -11835,7 +11835,7 @@
             },
             {
               "id": "382777",
-              "name": "Luciano Gonzalez",
+              "name": "Luciano González",
               "jersey": "9",
               "position": "SUB",
               "subbedIn": true,
@@ -17766,7 +17766,7 @@
           "minute": "55'",
           "period": 2,
           "teamId": "18",
-          "player": "Juan Álvarez",
+          "player": "Juan Ignacio Álvarez",
           "secondary": "Facundo Farías"
         },
         {
@@ -18077,7 +18077,7 @@
             },
             {
               "id": "228146",
-              "name": "Juan Álvarez",
+              "name": "Juan Ignacio Álvarez",
               "jersey": "22",
               "position": "SUB",
               "subbedIn": true,
