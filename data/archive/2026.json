@@ -1,7 +1,7 @@
 {
   "version": 1,
   "year": 2026,
-  "generatedAt": "2026-12-20T15:03:46.460Z",
+  "generatedAt": "2026-12-21T18:39:10.857Z",
   "source": "ESPN",
   "matches": [
     {
@@ -7238,7 +7238,7 @@
           "period": 2,
           "teamId": "11989",
           "player": "Lucas Varaldo",
-          "secondary": "Matias Vera"
+          "secondary": "Matías Vera"
         },
         {
           "type": "yellowCard",
@@ -7386,7 +7386,7 @@
             },
             {
               "id": "218440",
-              "name": "Matias Vera",
+              "name": "Matías Vera",
               "jersey": "22",
               "position": "CM-R",
               "subbedIn": false,
@@ -10250,7 +10250,7 @@
           "minute": "83'",
           "period": 2,
           "teamId": "11",
-          "player": "Facundo Valdez",
+          "player": "Facundo Valdéz",
           "secondary": "Maximiliano Gutiérrez"
         },
         {
@@ -10681,7 +10681,7 @@
           "bench": [
             {
               "id": "401383",
-              "name": "Facundo Valdez",
+              "name": "Facundo Valdéz",
               "jersey": "43",
               "position": "SUB",
               "subbedIn": true,
@@ -17546,7 +17546,7 @@
             },
             {
               "id": "218440",
-              "name": "Matias Vera",
+              "name": "Matías Vera",
               "jersey": "22",
               "position": "CM-R",
               "subbedIn": false,
