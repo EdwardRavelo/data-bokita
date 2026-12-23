@@ -1,7 +1,7 @@
 {
   "version": 1,
   "year": 2026,
-  "generatedAt": "2026-12-22T16:30:41.445Z",
+  "generatedAt": "2026-12-23T16:19:18.081Z",
   "source": "ESPN",
   "matches": [
     {
@@ -5234,7 +5234,7 @@
           "minute": "43'",
           "period": 1,
           "teamId": "15",
-          "player": "Adrián Martínez",
+          "player": "Adrián Nahuel Martínez",
           "secondary": null
         },
         {
@@ -5703,7 +5703,7 @@
             },
             {
               "id": "3038",
-              "name": "Adrián Martínez",
+              "name": "Adrián Nahuel Martínez",
               "jersey": "9",
               "position": "F",
               "subbedIn": false,
@@ -5883,7 +5883,7 @@
           "minute": "61'",
           "period": 2,
           "teamId": "12",
-          "player": "Matias Sepulveda",
+          "player": "Matías Sepúlveda",
           "secondary": "Eduardo Salvio"
         },
         {
@@ -6178,7 +6178,7 @@
             },
             {
               "id": "179904",
-              "name": "Matias Sepulveda",
+              "name": "Matías Sepúlveda",
               "jersey": "16",
               "position": "SUB",
               "subbedIn": true,
@@ -7238,7 +7238,7 @@
           "period": 2,
           "teamId": "11989",
           "player": "Lucas Varaldo",
-          "secondary": "Matías Vera"
+          "secondary": "Matias Vera"
         },
         {
           "type": "yellowCard",
@@ -7386,7 +7386,7 @@
             },
             {
               "id": "218440",
-              "name": "Matías Vera",
+              "name": "Matias Vera",
               "jersey": "22",
               "position": "CM-R",
               "subbedIn": false,
@@ -8383,7 +8383,7 @@
           "minute": "41'",
           "period": 1,
           "teamId": "20",
-          "player": "Julián Palacio",
+          "player": "Julián Palacios",
           "secondary": "Rafael Profini"
         },
         {
@@ -8407,7 +8407,7 @@
           "minute": "58'",
           "period": 2,
           "teamId": "20",
-          "player": "Julián Palacio",
+          "player": "Julián Palacios",
           "secondary": null
         },
         {
@@ -8448,7 +8448,7 @@
           "period": 2,
           "teamId": "20",
           "player": "Santiago Grella",
-          "secondary": "Julián Palacio"
+          "secondary": "Julián Palacios"
         },
         {
           "type": "substitution",
@@ -8620,7 +8620,7 @@
             },
             {
               "id": "298859",
-              "name": "Julián Palacio",
+              "name": "Julián Palacios",
               "jersey": "20",
               "position": "RM",
               "subbedIn": false,
@@ -10250,7 +10250,7 @@
           "minute": "83'",
           "period": 2,
           "teamId": "11",
-          "player": "Facundo Valdéz",
+          "player": "Facundo Valdez",
           "secondary": "Maximiliano Gutiérrez"
         },
         {
@@ -10681,7 +10681,7 @@
           "bench": [
             {
               "id": "401383",
-              "name": "Facundo Valdéz",
+              "name": "Facundo Valdez",
               "jersey": "43",
               "position": "SUB",
               "subbedIn": true,
@@ -11508,7 +11508,7 @@
           "minute": "72'",
           "period": 2,
           "teamId": "8950",
-          "player": "Luciano González",
+          "player": "Luciano Gonzalez",
           "secondary": "Ayrton Portillo"
         },
         {
@@ -11787,7 +11787,7 @@
             },
             {
               "id": "206740",
-              "name": "Facundo Altamira",
+              "name": "Facundo Altamirano",
               "jersey": "25",
               "position": "SUB",
               "subbedIn": false,
@@ -11835,7 +11835,7 @@
             },
             {
               "id": "382777",
-              "name": "Luciano González",
+              "name": "Luciano Gonzalez",
               "jersey": "9",
               "position": "SUB",
               "subbedIn": true,
@@ -15883,7 +15883,7 @@
           "minute": "69'",
           "period": 2,
           "teamId": "12",
-          "player": "Matias Sepulveda",
+          "player": "Matías Sepúlveda",
           "secondary": "Dylan Aquino"
         },
         {
@@ -16330,7 +16330,7 @@
           "bench": [
             {
               "id": "179904",
-              "name": "Matias Sepulveda",
+              "name": "Matías Sepúlveda",
               "jersey": "16",
               "position": "SUB",
               "subbedIn": true,
@@ -17546,7 +17546,7 @@
             },
             {
               "id": "218440",
-              "name": "Matías Vera",
+              "name": "Matias Vera",
               "jersey": "22",
               "position": "CM-R",
               "subbedIn": false,
@@ -18149,7 +18149,7 @@
             },
             {
               "id": "206740",
-              "name": "Facundo Altamira",
+              "name": "Facundo Altamirano",
               "jersey": "20",
               "position": "SUB",
               "subbedIn": false,
@@ -18464,7 +18464,7 @@
           "period": 2,
           "teamId": "20",
           "player": "Eric Ramírez",
-          "secondary": "Julián Palacio"
+          "secondary": "Julián Palacios"
         },
         {
           "type": "substitution",
@@ -18860,7 +18860,7 @@
             },
             {
               "id": "298859",
-              "name": "Julián Palacio",
+              "name": "Julián Palacios",
               "jersey": "20",
               "position": "RM",
               "subbedIn": false,
@@ -24288,7 +24288,7 @@
           "minute": "83'",
           "period": 2,
           "teamId": "885",
-          "player": "Juan Ignacio Díaz",
+          "player": "Juan David Díaz",
           "secondary": null
         },
         {
@@ -24477,7 +24477,7 @@
             },
             {
               "id": "246715",
-              "name": "Juan Ignacio Díaz",
+              "name": "Juan David Díaz",
               "jersey": "26",
               "position": "CD-L",
               "subbedIn": false,
@@ -27786,7 +27786,7 @@
             },
             {
               "id": "246715",
-              "name": "Juan Ignacio Díaz",
+              "name": "Juan David Díaz",
               "jersey": "26",
               "position": "CD-L",
               "subbedIn": false,
@@ -33967,7 +33967,7 @@
           "minute": "47'",
           "period": 2,
           "teamId": "15",
-          "player": "Adrián Martínez",
+          "player": "Adrián Nahuel Martínez",
           "secondary": null
         },
         {
@@ -34260,7 +34260,7 @@
             },
             {
               "id": "3038",
-              "name": "Adrián Martínez",
+              "name": "Adrián Nahuel Martínez",
               "jersey": "9",
               "position": "CF-L",
               "subbedIn": false,
@@ -36137,7 +36137,7 @@
           "bench": [
             {
               "id": "361299",
-              "name": "Tomás Pérez",
+              "name": "Tomas Perez",
               "jersey": "25",
               "position": "SUB",
               "subbedIn": false,
