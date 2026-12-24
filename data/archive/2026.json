@@ -1,7 +1,7 @@
 {
   "version": 1,
   "year": 2026,
-  "generatedAt": "2026-12-23T16:19:18.081Z",
+  "generatedAt": "2026-12-24T16:10:00.050Z",
   "source": "ESPN",
   "matches": [
     {
@@ -5234,7 +5234,7 @@
           "minute": "43'",
           "period": 1,
           "teamId": "15",
-          "player": "Adrián Nahuel Martínez",
+          "player": "Adrián Martínez",
           "secondary": null
         },
         {
@@ -5703,7 +5703,7 @@
             },
             {
               "id": "3038",
-              "name": "Adrián Nahuel Martínez",
+              "name": "Adrián Martínez",
               "jersey": "9",
               "position": "F",
               "subbedIn": false,
@@ -7238,7 +7238,7 @@
           "period": 2,
           "teamId": "11989",
           "player": "Lucas Varaldo",
-          "secondary": "Matias Vera"
+          "secondary": "Matías Vera"
         },
         {
           "type": "yellowCard",
@@ -7386,7 +7386,7 @@
             },
             {
               "id": "218440",
-              "name": "Matias Vera",
+              "name": "Matías Vera",
               "jersey": "22",
               "position": "CM-R",
               "subbedIn": false,
@@ -14673,7 +14673,7 @@
           "minute": "84'",
           "period": 2,
           "teamId": "7764",
-          "player": "Pablo Thomaz",
+          "player": "Pablo Ferreira",
           "secondary": "Ivan Gomez"
         },
         {
@@ -14976,7 +14976,7 @@
             },
             {
               "id": "274441",
-              "name": "Pablo Thomaz",
+              "name": "Pablo Ferreira",
               "jersey": "26",
               "position": "SUB",
               "subbedIn": true,
@@ -17546,7 +17546,7 @@
             },
             {
               "id": "218440",
-              "name": "Matias Vera",
+              "name": "Matías Vera",
               "jersey": "22",
               "position": "CM-R",
               "subbedIn": false,
@@ -33967,7 +33967,7 @@
           "minute": "47'",
           "period": 2,
           "teamId": "15",
-          "player": "Adrián Nahuel Martínez",
+          "player": "Adrián Martínez",
           "secondary": null
         },
         {
@@ -34260,7 +34260,7 @@
             },
             {
               "id": "3038",
-              "name": "Adrián Nahuel Martínez",
+              "name": "Adrián Martínez",
               "jersey": "9",
               "position": "CF-L",
               "subbedIn": false,
@@ -37116,7 +37116,7 @@
           "minute": "70'",
           "period": 2,
           "teamId": "7764",
-          "player": "Pablo Thomaz",
+          "player": "Pablo Ferreira",
           "secondary": null
         },
         {
@@ -37188,7 +37188,7 @@
           "minute": "90'+2'",
           "period": 2,
           "teamId": "7764",
-          "player": "Pablo Thomaz",
+          "player": "Pablo Ferreira",
           "secondary": null
         },
         {
@@ -37196,7 +37196,7 @@
           "minute": "90'+2'",
           "period": 2,
           "teamId": "7764",
-          "player": "Pablo Thomaz",
+          "player": "Pablo Ferreira",
           "secondary": null
         },
         {
@@ -37553,7 +37553,7 @@
             },
             {
               "id": "274441",
-              "name": "Pablo Thomaz",
+              "name": "Pablo Ferreira",
               "jersey": "26",
               "position": "LM",
               "subbedIn": false,
